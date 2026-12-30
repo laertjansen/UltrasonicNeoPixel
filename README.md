@@ -10,4 +10,7 @@ The parts for this build:
 
 <img width="1280" height="720" alt="LED_Ring" src="https://github.com/user-attachments/assets/b967af8f-f339-4099-b712-aab7c77379c0" />
 
+<img width="1280" height="720" alt="Glass" src="https://github.com/user-attachments/assets/9009f7c9-5510-4b42-add9-3ceb3f169cda" />
+
+
 
